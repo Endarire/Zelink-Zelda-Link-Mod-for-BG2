@@ -5,6 +5,9 @@ Smiling Imp's recruitable Zelda &amp; Link mod for BGII, BG2EE, and EET.  Rescue
 
 Preserved on GitHub for posterity.  Bug fixed by Claude.
 
+**1.7's Changes**
+- More bugs fixed.
+
 **1.4's Changes**
 - Seemingly every bug fixed.
 - Every icon has a proper sepia sketch now.
